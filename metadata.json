@@ -1,0 +1,6 @@
+{
+  "name": "name808 — Brain² Creation Studio",
+  "description": "Phone-first modular agent studio featuring the 8th IOP Brain² playground, 246 pillars, 20 Cue agents, BYOX Google Apps Script templates, Muse Spaces, voice synthesis, and Obsidian/GitHub/Termux bridges.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
